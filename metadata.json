@@ -1,0 +1,10 @@
+{
+  "name": "UberFix - Store Maintenance",
+  "description": "نظام أوبرا فيكس لإدارة الصيانات المعمارية والمرافق للمحلات التجارية والمتاجر مع الخريطة ثلاثية الأبعاد والمساعد الذكي",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
